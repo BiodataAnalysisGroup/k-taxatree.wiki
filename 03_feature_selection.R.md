@@ -1,0 +1,1 @@
+This script performs a few preprocessing steps aiming to remove the non informative features.
