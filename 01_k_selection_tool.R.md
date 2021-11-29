@@ -13,5 +13,11 @@ The input file must contain the taxonomies and the nucleotide reads of each sequ
 | ID-24128 | k__Bacteria | p__Bacteroidetes | c__[Rhodothermi] | o__[Rhodothermales] | Unassigned | Unassigned | Unassigned | TACGGAGGGT... | 
 | ID-89036 | k__Bacteria | p__Bacteroidetes | c__[Rhodothermi] | o__[Rhodothermales] | f__Rhodothermaceae | Unassigned | Unassigned | TACGGAGGCA... |
 
+### Outputs
+The script creates a file named `silhouette_scores.txt` of the following structure:
+| k | kingdom | phylum | class | order | 
+| ----- | ----- | ----- | ----- | ----- |
+| 4 | 0.1746156 | -0.01131122 | 0.05735578 | 0.1002412 | 
+
 
  
