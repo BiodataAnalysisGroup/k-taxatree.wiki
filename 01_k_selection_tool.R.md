@@ -6,12 +6,12 @@ The script requires the following input parameters:
 - ```kvals```: numerical vector of the k-values that will be checked (default is `c(4:9)`)
 
 The input file must contain the taxonomies and the nucleotide reads of each sequence organized in a table, following the structure presented below:
-```
+
 | ID | kingdom | phylum | class | order | family | genus | species | sequence |
 | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | 
 | ID-10213 | k__Bacteria | p__Bacteroidetes | c__[Rhodothermi] | o__[Rhodothermales] | f__Rhodothermaceae | Unassigned | Unassigned | TACGGAGGGT... | 
 | ID-24128 | k__Bacteria | p__Bacteroidetes | c__[Rhodothermi] | o__[Rhodothermales] | Unassigned | Unassigned | Unassigned | TACGGAGGGTG... | 
 | ID-89036 | k__Bacteria | p__Bacteroidetes | c__[Rhodothermi] | o__[Rhodothermales] | f__Rhodothermaceae | Unassigned | Unassigned | TACGGAGGGTGCA... |
-``` 
+
 
  
