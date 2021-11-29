@@ -2,7 +2,7 @@ This script creates the kmer matrix given the input dataset and the selected k-v
 
 ### Inputs
 - ```taxa_file```: filepath of the input data (default is the `'emp-data/emp-taxonomy-train-test.csv'`, filepath of the training subset)
-- ```k```: k-mer length chosen from the results of the previous step `01_k_selection_tool.R` (default i `6`)
+- ```k```: k-mer length chosen from the results of the previous step `01_k_selection_tool.R` (default value is `6`)
 
 The input file must contain the taxonomies and the nucleotide reads of each sequence organized in a table, following the structure presented below:
 
