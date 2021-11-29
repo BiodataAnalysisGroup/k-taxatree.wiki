@@ -1,0 +1,1 @@
+This script implements a  method to determine the k-length that best separates the different classes of the dataset. 
