@@ -1,1 +1,1 @@
-This script implements a  method to determine the k-length that best separates the different classes of the dataset. 
+This script implements a  method to determine the k-value that best separates the different classes of the dataset. It calculates the average silhouette score of the classes of each taxonomic level and saves the results in the folder 
