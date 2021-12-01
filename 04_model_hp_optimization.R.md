@@ -40,17 +40,13 @@ The entire process was performed in an Ubuntu server with 141GB RAM and 32 cores
 - `one_error` 
 - `coverage` 
 - `ranking_loss`
+
 for the different hyperparameter combinations mentioned above. The results are stored in matrices of the following format:
 
 | hyperparameters(e.g. predict_threshold) | accuracy | micro-precision | macro-precision | micro-recall | macro-recall | micro-fmeasure | macro-fmeasure | ... |
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
 | 0.5 | 0.929860984364543 | 0.990425449772218 | 0.986266763116727 | 0.939982412428551 | 0.7265836797449 | 0.964544873481972 | 0.776589850688802 | ... |
 
-
-
-
-
-
-
+The files are stored by default in the folders [Output/hp optimization](https://github.com/BiodataAnalysisGroup/k-taxatree/tree/main/Output/hp%20optimization) and [Output/predict threshold](https://github.com/BiodataAnalysisGroup/k-taxatree/tree/main/Output/predict%20threshold).
 
 
