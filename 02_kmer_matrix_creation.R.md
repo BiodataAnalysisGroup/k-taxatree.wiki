@@ -19,3 +19,5 @@ For `k`=6 the script creates a csv file named `kmerMatrix_k_6.csv`, that contain
 | 1 | 0 | 0 | 0 | ... | 
 | 1 | 0 | 1 | 0 | ... | 
 | 0 | 0 | 1 | 1 | ... | 
+
+By default, the file is saved in the folder [Output/kmer-matrix-creation](https://github.com/BiodataAnalysisGroup/k-taxatree/tree/main/Output/kmer-matrix-creation).
