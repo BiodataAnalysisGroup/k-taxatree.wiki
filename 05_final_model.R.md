@@ -6,6 +6,7 @@ The script requires as input the taxonomy table of the training subset, located 
 It creates a multi-label Random forest model with the following parameters:
 - `ntree`: 300
 - `mtry`: 17
+
 defined in lines 25-26.
 
 ### Outputs
